@@ -1,0 +1,7 @@
+[submodule "CAN_DBC_DP16"]
+	path = CAN_DBC_DP16
+	url = https://github.com/DynamisElectronics2025/CAN_DBC_DP16/
+	branch = SCAU_dev
+[submodule "Bootloader-F0"]
+	path = Bootloader-F0
+	url = https://github.com/DynamisElectronics2025/Bootloader-F0

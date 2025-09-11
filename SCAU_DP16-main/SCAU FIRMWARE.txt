@@ -1,0 +1,23 @@
+Macroblocchi princiali
+
+- Inizializzazione ADC
+	Basta farlo anche solo la prima volta
+	(magari si può implementare la lettura del registro e se non combacia con quello salvato in memoria lo si riscrive)
+- Inizializzazione SPI
+	Nulla di che, basta inzializzare la comunicazione SPI e mandare il messaggio di lettura diretta dei dati
+- controllo SPI e lettura dai con SPI
+	Gestione errori
+
+- Gestione dati
+	I dati possono essere memorizzati per poi essere mandati subito sul CAN
+- Invio dati con CAN
+	Il message frame del CAN supporta al massimo 8byte, quindi si riesce a mandare il valore di 4 sensori alla volta. Con sue messaggi si riesce a mandare tutto.
+
+
+Altro
+- Monitorare che la lettura di tensione del SDC non scenda sotto un certo limite, magari si può usare una callback che avvisa il micro quando la tensione scende troppo
+- Ricordati che c'è da programmare anche il diff amplifier della lodacell. Quello bisogna creare una funzione a parte che quando la scheda si attiva deve programmarlo usando alto e basso della GPIO. 
+
+
+Debug
+- Abilitare l'uart e reindirizzare i messaggi del printf all'uart
